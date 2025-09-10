@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Bom Dia Amor 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: url("https://i.postimg.cc/nzmwn0dx/IMG-20250910-075706-598.webp") no-repeat center center/cover;
+      color: white;
+    }
+
+    .caixinha {
+      padding: 20px 40px;
+      border-radius: 20px;
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.0);
+      /* transparente */
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 6px #000;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    p {
+      font-size: 20px;
+      min-height: 50px;
+      text-shadow: 1px 1px 3px #000;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    button {
+      margin: 10px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 20px;
+      background: linear-gradient(45deg, #ff9ccf, #ff69b4);
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.05);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    .pulse-button {
+      animation: pulse 2s infinite;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="caixinha">
+    <h2>Oi amor, bom dia 🤍</h2>
+    <p id="mensagem"></p>
+    <div>
+      <button class="pulse-button" onclick="window.open('https://youtu.be/AbvpqJBTERY?si=DzY9nUun-qgWXGYb', '_blank')">
+        Quero começar o dia sorrindo e agradecendo esse delícia 🫶🏻
+      </button>
+      <button class="pulse-button" onclick="window.open('https://youtu.be/o4i_GbP5B2o?si=ONsfswcaidNBModo', '_blank')">
+        Quero ser desdivada acabando com a brincadeira desse delícia🙄
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const texto = "Passei aqui só pra mostrar como sou foda fznd as coisas, bjao e vou te dar essa opções aí 😎";
+    let i = 0;
+
+    function digitar() {
+      if (i < texto.length) {
+        document.getElementById("mensagem").innerHTML += texto.charAt(i);
+        i++;
+        setTimeout(digitar, 70);
+      }
+    }
+    digitar();
+  </script>
+</body>
+
+</html>
